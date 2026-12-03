@@ -9,8 +9,6 @@
 	var $window = $(window),
 		$body = $('body'),
 		$header = $('#header'),
-		$footer = $('#footer'),
-		$main = $('#main'),
 		settings = {
 
 			// Parallax background effect?
@@ -30,13 +28,6 @@
 			xsmall:  [ null,      '480px'  ],
 		});
 
-	// Play initial animations on page load.
-		$window.on('load', function() {
-			window.setTimeout(function() {
-				$body.removeClass('is-preload');
-			}, 100);
-		});
-
 	// Touch?
 		if (browser.mobile) {
 
@@ -50,78 +41,36 @@
 
 		}
 
-	// Footer.
-		breakpoints.on('<=medium', function() {
-			$footer.insertAfter($main);
-		});
+	// Header parallax background.
 
-		breakpoints.on('>medium', function() {
-			$footer.appendTo($header);
-		});
+		// Disable parallax on IE (smooth scrolling is jerky), and on mobile platforms (= better performance).
+			if (browser.name == 'ie'
+			||	browser.mobile)
+				settings.parallax = false;
 
-	// Header.
+		if (settings.parallax) {
 
-		// Parallax background.
+			breakpoints.on('<=medium', function() {
 
-			// Disable parallax on IE (smooth scrolling is jerky), and on mobile platforms (= better performance).
-				if (browser.name == 'ie'
-				||	browser.mobile)
-					settings.parallax = false;
+				$window.off('scroll.strata_parallax');
+				$header.css('background-position', '');
 
-			if (settings.parallax) {
+			});
 
-				breakpoints.on('<=medium', function() {
+			breakpoints.on('>medium', function() {
 
-					$window.off('scroll.strata_parallax');
-					$header.css('background-position', '');
+				$header.css('background-position', 'left 0px');
 
-				});
-
-				breakpoints.on('>medium', function() {
-
-					$header.css('background-position', 'left 0px');
-
-					$window.on('scroll.strata_parallax', function() {
-						$header.css('background-position', 'left ' + (-1 * (parseInt($window.scrollTop()) / settings.parallaxFactor)) + 'px');
-					});
-
-				});
-
-				$window.on('load', function() {
-					$window.triggerHandler('scroll');
-				});
-
-			}
-
-	// Main Sections: Two.
-
-		// Lightbox gallery.
-			$window.on('load', function() {
-
-				$('#two').poptrox({
-					caption: function($a) { return $a.next('h3').text(); },
-					overlayColor: '#2c2c2c',
-					overlayOpacity: 0.85,
-					popupCloserText: '',
-					popupLoaderText: '',
-					selector: '.work-item a.image',
-					usePopupCaption: true,
-					usePopupDefaultStyling: false,
-					usePopupEasyClose: false,
-					usePopupNav: true,
-					windowMargin: (breakpoints.active('<=small') ? 0 : 50)
+				$window.on('scroll.strata_parallax', function() {
+					$header.css('background-position', 'left ' + (-1 * (parseInt($window.scrollTop()) / settings.parallaxFactor)) + 'px');
 				});
 
 			});
 
-			function enableHeaderLinks() {
-  document.querySelectorAll('#header a').forEach(a => {
-    a.style.pointerEvents = 'auto';
-  });
-}
+			$window.on('load', function() {
+				$window.triggerHandler('scroll');
+			});
 
-window.addEventListener('load', enableHeaderLinks);
-window.addEventListener('hashchange', enableHeaderLinks);
-
+		}
 
 })(jQuery);

@@ -2702,3 +2702,34 @@ input, select, textarea {
 	.us-map path.mn {
 		fill: rgb(216, 69, 69);
 	}
+/* Body text */
+body, input, select, textarea {
+    font-family: 'Lato', sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 400;
+}
+
+/* Sidebar name */
+#header h2 {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 1.6em;
+}
+
+/* Sidebar information and navigation */
+#header h4, #header h5, #nav {
+    font-family: 'Lato', sans-serif;
+}
+
+/* Publication text */
+#pubs p {
+    font-size: 1em;
+    line-height: 1.7;
+    margin-bottom: 1.4em;
+}

@@ -2767,9 +2767,13 @@ h1, h2, h3 {
 	}
 
 	body.fun-page #fun-main {
-		max-width: 54em;
-		margin: 0 auto;
-		padding: 7em 3em 4em 3em;
+		margin: 0;
+		padding: 7em 1in 4em 1in; /* top, right, bottom, left */
+	}
+
+	/* Keep the cat photo from being enlarged past its real size */
+	body.fun-page .image.lanl img {
+		max-width: min(100%, 430px);
 	}
 
 	body.fun-page h1, body.fun-page h2, body.fun-page h3,
@@ -2820,11 +2824,131 @@ h1, h2, h3 {
 
 	@media screen and (max-width: 736px) {
 		body.fun-page #fun-main {
-			padding: 6em 1.5em 3em 1.5em;
+			padding: 6em 1em 3em 1em;
 		}
 
 		body.fun-page .back-arrow {
 			top: 1em;
 			left: 1em;
+		}
+	}
+
+/* Photo gallery (misc page): rows of equal height, photos never cropped */
+
+	.photo-grid {
+		--row: 230px;
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 8px;
+		margin: 0 0 3em 0;
+	}
+
+	.photo-grid a {
+		flex: var(--ratio) 1 calc(var(--ratio) * var(--row));
+		max-width: min(100%, calc(var(--ratio) * var(--row) * 2.6));
+		aspect-ratio: var(--ratio);
+		overflow: hidden;
+		background: #24262b;
+	}
+
+	.photo-grid img {
+		display: block;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		transition: opacity 0.2s ease-in-out;
+	}
+
+	.photo-grid a:hover img {
+		opacity: 0.85;
+	}
+
+	.photo-grid a:focus-visible, #photo-viewer button:focus-visible {
+		outline: 2px solid #ffffff;
+		outline-offset: 2px;
+	}
+
+	#photo-viewer {
+		width: 100vw;
+		height: 100vh;
+		height: 100dvh;
+		max-width: none;
+		max-height: none;
+		margin: 0;
+		padding: 0;
+		border: 0;
+		background: rgba(10, 10, 12, 0.96);
+		color: rgba(255, 255, 255, 0.85);
+	}
+
+	#photo-viewer figure {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 0.75em;
+		height: 100%;
+		padding: 3.5em 4.5em 1.5em 4.5em;
+	}
+
+	#photo-viewer img {
+		min-height: 0;
+		max-width: 100%;
+		max-height: 100%;
+		object-fit: contain;
+	}
+
+	#photo-viewer figcaption {
+		flex-shrink: 0;
+		text-align: center;
+	}
+
+	#photo-viewer figcaption:empty {
+		display: none;
+	}
+
+	#photo-viewer button {
+		position: absolute;
+		width: 48px;
+		height: 48px;
+		padding: 0;
+		border: 0;
+		background: none;
+		color: #ffffff;
+		font: 32px/48px 'Lato', sans-serif;
+		cursor: pointer;
+		opacity: 0.7;
+	}
+
+	#photo-viewer button:hover {
+		opacity: 1;
+	}
+
+	#photo-viewer .close { top: 6px; right: 12px; }
+	#photo-viewer .prev { top: calc(50% - 24px); left: 12px; }
+	#photo-viewer .next { top: calc(50% - 24px); right: 12px; }
+
+	#photo-viewer.single .prev, #photo-viewer.single .next {
+		display: none;
+	}
+
+	body:has(#photo-viewer[open]) {
+		overflow: hidden;
+	}
+
+	@media screen and (max-width: 736px) {
+		.photo-grid {
+			--row: 140px;
+			gap: 6px;
+		}
+
+		#photo-viewer figure {
+			padding: 3.5em 0.5em 4em 0.5em;
+		}
+
+		#photo-viewer .prev, #photo-viewer .next {
+			top: auto;
+			bottom: 8px;
 		}
 	}

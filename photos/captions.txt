@@ -1,0 +1,162 @@
+# One photo per line (the page sorts them by date taken, newest first):
+#   filename | caption
+# The caption is optional. New photos are added, and this list re-sorted, by update.py.
+# After editing, run:  python3 photos/update.py
+
+1774C053-C239-4C56-8EE8-E0C6C623892D.JPG | Antelope Canyon, AZ
+C4450F3F-8C00-431C-BFBF-C37B89B65272.JPG | Antelope Canyon, AZ
+DSC06474.jpg | Antelope Canyon, AZ
+DSC06455.JPG | Antelope Canyon, AZ
+DSC06430.JPG | Antelope Canyon, AZ
+DSC06361.jpg | Antelope Canyon, AZ
+DSC06276.JPG | Antelope Canyon, AZ
+FE6F0157-5196-4F6C-84E0-6174C8FA12B4.jpg | Flagstaff, AZ
+DSC06088.jpg | Flagstaff, AZ
+C65C7B1F-44BE-4BDD-93AF-632728E0CD9C.JPG | Flagstaff, AZ
+DSC06066.JPG | Flagstaff, AZ
+7AFDE0D5-D705-4293-B466-CA78E8EE317E.jpg | Flagstaff, AZ
+DSC06036.JPG | Flagstaff, AZ
+DSC06031.JPG | Flagstaff, AZ
+DSC06019.JPG | Flagstaff, AZ
+DSC05998.JPG | Flagstaff, AZ
+DSC05946.JPG | Flagstaff, AZ
+DSC05941.JPG | Flagstaff, AZ
+DSC05864.JPG | Flagstaff, AZ
+DSC05851-2.jpg | Grand Canyon National Park
+DSC05816.jpg | Grand Canyon National Park
+DSC05785.jpg | Grand Canyon National Park
+DSC05770.JPG | Grand Canyon National Park
+DSC05731.JPG | Grand Canyon National Park
+DSC05698.JPG | Grand Canyon National Park
+596D5C55-F4AC-4BB7-9E61-5ECE54164BAA.JPG | Grand Canyon National Park
+DSC05670.JPG | Grand Canyon National Park
+DSC05663.JPG | Grand Canyon National Park
+DSC05660-2.JPG | Grand Canyon National Park
+DSC05649.JPG | Grand Canyon National Park
+DSC05645.JPG | Grand Canyon National Park
+DSC05639.JPG | Grand Canyon National Park
+DSC05620.JPG | Grand Canyon National Park
+65B1F933-ECFA-409D-B9C4-025E8406321E.jpg | Grand Canyon National Park
+DSC05599.JPG | Grand Canyon National Park
+36B6F98B-91AC-440D-B4B9-2A665C1455A5.JPG | Glacier Bay National Park, Alaska
+DSC05363.jpg | Glacier Bay National Park, Alaska
+DSC05313.jpg | Glacier Bay National Park, Alaska
+95A6AAF3-C602-4D69-AC77-1E05F6D55952.JPG | Glacier Bay National Park, Alaska
+DSC05268.JPG | Glacier Bay National Park, Alaska
+DSC05250.JPG | Glacier Bay National Park, Alaska
+DSC05181.JPG | Glacier Bay National Park, Alaska
+38FD428B-7B33-427B-B010-15D647C8B54B.jpg | Glacier Bay National Park, Alaska
+DSC05135.JPG | Glacier Bay National Park, Alaska
+DSC04825.JPG | Glacier Bay National Park, Alaska
+DSC04794.JPG | Glacier Bay National Park, Alaska
+DSC04599.JPG | Juneau, Alaska
+2B5A9055-B96C-4C04-9164-DB88526A10C9.jpg | Juneau, Alaska
+DSC04395-3.JPG | San Francisco
+DSC04366-2.JPG | San Francisco
+DSC04360-2.jpg | San Francisco
+DSC04320.JPG | San Francisco
+DSC04287.jpg | San Francisco
+DSC04258-2.JPG | Yosemmite National Park
+DSC04233.jpg | Yosemmite National Park
+DSC04220 4.00.08 PM.jpg | Yosemmite National Park
+DSC04206 4.00.08 PM.jpg | Yosemmite National Park
+DSC04193 4.00.08 PM.jpg | Yosemmite National Park
+DSC04149-2.jpg | Yosemmite National Park
+FullSizeRender_VSCO 2.jpg | Yosemmite National Park
+DSC04081.jpg | Yosemmite National Park
+DSC04041.jpg | Yosemmite National Park
+DSC04017_VSCO.JPG | Yosemmite National Park
+FullSizeRender_VSCO.jpg | Yosemmite National Park
+DSC03989-2.jpg | Yosemmite National Park
+DSC03897_VSCO.JPG | Sequoia National Park
+DSC03885.jpg | Sequoia National Park
+DSC03850_VSCO 2.jpg | Sequoia National Park
+DSC03759_VSCO 2.JPG | Sequoia National Park
+DSC03736-2_VSCO 2.jpg | Sequoia National Park
+DSC03730_VSCO 2.jpg | Sequoia National Park
+61A13BFA-70A2-43C7-9733-8BF9C4356B5B 2.JPG | Sequoia National Park
+DSC03670 2.JPG | Sequoia National Park
+DSC03668_VSCO 2.JPG | Sequoia National Park
+DSC03655 2.JPG | Sequoia National Park
+DSC03630-2 2.jpg | Sequoia National Park
+DSC03611 2.jpg | Sequoia National Park
+DSC03556 2.JPG | Sequoia National Park
+DSC03484_VSCO 2.jpg | Sequoia National Park
+DSC03466 2.JPG | Sequoia National Park
+DSC03427 2.JPG | Sequoia National Park
+DSC03371.jpg | Sequoia National Park
+DSC03011_VSCO.JPG | Lake 22, Washington
+DSC03002_VSCO.jpg | Lake 22, Washington
+15E27000-3A0C-4B52-BD12-23C6817FCAAA.JPG | Lake 22, Washington
+DSC02919.jpg | Lake 22, Washington
+DSC02442.JPG | Pacifica, CA
+DSC02380_VSCO.jpg | Pacifica, CA
+DF3D5342-45E9-4A74-87A4-53A4B6974067.jpg | San Francisco
+DSC01917 4.12.06 PM.jpg | Big Sur, CA
+DSC01914 4.12.06 PM.JPG | Big Sur, CA
+DSC01822_VSCO.JPG | Big Sur, CA
+474BF6E7-3CCE-47FB-BD2B-E61ECF00E10E.jpg | Big Sur, CA
+DSC01798_VSCO.jpg | Big Sur, CA
+DSC01614 4.12.06 PM.JPG | Big Sur, CA
+DSC01514 4.12.06 PM.JPG | Big Sur, CA
+FullSizeRender_VSCO 4.12.06 PM.JPG | Joshua Tree National Park
+2ED8736A-9568-45D7-BC46-9A2B6AA88905.jpg | Joshua Tree National Park
+DSC00983_VSCO.JPG | Joshua Tree National Park
+DSC00919_VSCO.JPG | Joshua Tree National Park
+D44A5FF5-CE7D-4292-990E-26376432BCB8.JPG | Joshua Tree National Park
+244470DE-0E74-487F-8DA4-A80D40DEA8BD.JPG | Joshua Tree National Park
+9893C35C-BF82-4163-A1B2-3F4AF1FBDF19.JPG | Saguaro National Park
+DSC00101.JPG | Saguaro National Park
+DSC00091.jpg | Saguaro National Park
+48C8A07F-BFA4-426B-AB14-598B21929C06.jpg | Lost Dutchmann State Park, AZ
+IMG_3329.jpeg | Saguaro National Park
+DSC_0708.jpeg | Olympic National Park
+DSC_0702.jpeg | Olympic National Park
+DSC_0681.jpeg | Olympic National Park
+DSC_0669.jpeg | Olympic National Park
+DSC_0604.jpeg | Olympic National Park
+DSC_0448.jpeg | Olympic National Park
+IMG_2844.JPG | Mount Rainier National Park
+IMG_2835.JPG | Mount Rainier National Park
+D4031A4B-E108-4667-9840-F9ABB7BCB599.jpeg | Petrified Forest National Park
+IMG_2680.jpeg | Petrified Forest National Park
+IMG_2660.jpeg | Petrified Forest National Park
+IMG_2591.jpeg | Petrified Forest National Park
+IMG_2589.jpeg | Petrified Forest National Park
+IMG_2563.jpeg | Petrified Forest National Park
+IMG_2555.jpeg | Petrified Forest National Park
+IMG_2531.jpeg | Canyon de Chelly, AZ
+IMG_7003.jpeg | Canyon de Chelly, AZ
+2BF5D7CE-8324-4FC7-868F-03DBC96F37CA.jpeg | Monument Valley, Utah
+2B32E57E-A0F9-4DDD-AB95-B7634A121E35.jpeg | Monument Valley, Utah
+65A702C7-A783-4E70-8DF9-B94F12EE888A.jpeg | Monument Valley, Utah
+IMG_2417.jpeg | Monument Valley, Utah
+941CABE9-7E64-4C18-B24B-C77E14369844.jpeg | Monument Valley, Utah
+37BEAA10-0F78-439D-98BE-D9BDAA05E8F0.jpeg | Lake Powell, AZ
+15A8D2A3-5E23-43A3-BD0E-05E5D3C88EA4.jpeg | Lake Powell, AZ
+ADF5D31D-0A11-4E1D-BFF8-5D50EE614856.jpeg | Horseshoe Bend, AZ
+388C62F6-A334-4049-A961-09AE96FB2900.jpeg | Horseshoe Bend, AZ
+3D348EB8-1946-46C7-851D-60E6ABE02189.jpeg | Horseshoe Bend, AZ
+FC84B245-ABE6-485B-8199-AC8CDFD1EBCB.jpeg | Horseshoe Bend, AZ
+E667434F-D93D-406A-B0D5-39D45D897662.jpeg | Horseshoe Bend, AZ
+IMG_2146.jpeg | Lake Powell, AZ
+1CB2F324-9E83-486B-9B0F-F101D0A6548F.jpeg | Zion National Park
+IMG_1952.jpeg | Zion National Park
+IMG_1945.jpeg | Zion National Park
+E1DEB73C-B46E-4897-8FD9-3D1A86376038.jpeg | Zion National Park
+1F65D54D-5594-47E0-A9FA-0E70DDD159C6.jpeg | Zion National Park
+IMG_1789.jpeg | Zion National Park
+55265B42-7543-4E07-A7D2-B66889212890.jpeg | Zion National Park
+IMG_1629.JPG | Valles Caldera, New Mexico
+IMG_1626.JPG | Valles Caldera, New Mexico
+IMG_1621.JPG | Valles Caldera, New Mexico
+IMG_1574.JPG | Los Alamos, New Mexico
+IMG_1547.JPG | White Sands National Park
+IMG_1539.JPG | White Sands National Park
+IMG_1531.JPG | White Sands National Park
+IMG_1520.JPG | White Sands National Park
+IMG_1519.JPG | White Sands National Park
+IMG_1492.JPG | White Sands National Park
+IMG_1486.JPG | White Sands National Park
+IMG_1482.JPG | White Sands National Park
+IMG_5048.jpeg | Seattle, Washington

@@ -62,7 +62,11 @@
 				$header.css('background-position', 'left 0px');
 
 				$window.on('scroll.strata_parallax', function() {
-					$header.css('background-position', 'left ' + (-1 * (parseInt($window.scrollTop()) / settings.parallaxFactor)) + 'px');
+					// The photo is 115% of the header's height (main.css), so stop once its
+					// extra 15% has scrolled by: any further and a gap would open at the bottom.
+					var room = $header.outerHeight() * 0.15,
+						shift = Math.min(parseInt($window.scrollTop()) / settings.parallaxFactor, room);
+					$header.css('background-position', 'left ' + (-1 * shift) + 'px');
 				});
 
 			});

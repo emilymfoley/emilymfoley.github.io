@@ -2426,7 +2426,7 @@ input, select, textarea {
 		background-image: url("images/overlay.png"),  url("../../images/header-bg.jpg");
 		background-position: top left,							top left;
 		background-repeat: repeat,								no-repeat;
-		background-size: auto,								cover;
+		background-size: auto,								auto 115%; /* extra height for the scroll effect in main.js */
 		color: rgba(255, 255, 255, 0.5);
 		height: 100%;
 		left: 0;

@@ -2423,10 +2423,10 @@ input, select, textarea {
 		justify-content: space-between;
 		background-color: #1f1815;
 		background-attachment: scroll,								scroll;
-		background-image: url("images/overlay.png"),  url("../../images/Screenshot\ 2026-12-13\ at\ 1.24.46\ PM.png");
+		background-image: url("images/overlay.png"),  url("../../images/header-bg.jpg");
 		background-position: top left,							top left;
 		background-repeat: repeat,								no-repeat;
-		background-size: auto,								120%;
+		background-size: auto,								cover;
 		color: rgba(255, 255, 255, 0.5);
 		height: 100%;
 		left: 0;

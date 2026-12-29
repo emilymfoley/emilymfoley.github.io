@@ -2758,3 +2758,73 @@ h1, h2, h3 {
     background-color: white;
     border-radius: 50%;
 }
+/* Fun stuff page: full-page background, no sidebar */
+
+	body.fun-page {
+		background: #18191c;
+		color: rgba(255, 255, 255, 0.85);
+		min-height: 100vh;
+	}
+
+	body.fun-page #fun-main {
+		max-width: 54em;
+		margin: 0 auto;
+		padding: 7em 3em 4em 3em;
+	}
+
+	body.fun-page h1, body.fun-page h2, body.fun-page h3,
+	body.fun-page strong, body.fun-page b {
+		color: #ffffff;
+	}
+
+	body.fun-page #misc > header.major {
+		margin-top: 2.5em;
+	}
+
+	body.fun-page #misc > header.major:first-child {
+		margin-top: 0;
+	}
+
+	body.fun-page .back-arrow {
+		position: fixed;
+		top: 1.5em;
+		left: 1.5em;
+		z-index: 100;
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4em;
+		font-family: 'Lato', sans-serif;
+		font-size: 1em;
+		font-weight: 400;
+		letter-spacing: 0.05em;
+		color: #fcfbfb;
+		border: 0;
+		text-decoration: none;
+		transition: color 0.2s ease-in-out;
+	}
+
+	body.fun-page .back-arrow svg {
+		width: 1.5em;
+		height: 1.5em;
+		stroke: currentColor;
+		transition: transform 0.2s ease-in-out;
+	}
+
+	body.fun-page .back-arrow:hover {
+		color: #7b8192 !important;
+	}
+
+	body.fun-page .back-arrow:hover svg {
+		transform: translateX(-4px);
+	}
+
+	@media screen and (max-width: 736px) {
+		body.fun-page #fun-main {
+			padding: 6em 1.5em 3em 1.5em;
+		}
+
+		body.fun-page .back-arrow {
+			top: 1em;
+			left: 1em;
+		}
+	}

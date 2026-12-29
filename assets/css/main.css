@@ -2892,10 +2892,12 @@ h1, h2, h3 {
 		padding: 3.5em 4.5em 1.5em 4.5em;
 	}
 
+	/* The image fills a fixed area, so the caption stays put whatever size the photo is
+	   and whether it has loaded yet. */
 	#photo-viewer img {
+		flex: 1 1 0;
 		min-height: 0;
-		max-width: 100%;
-		max-height: 100%;
+		width: 100%;
 		object-fit: contain;
 	}
 
@@ -2940,6 +2942,7 @@ h1, h2, h3 {
 	@media screen and (max-width: 736px) {
 		.photo-grid {
 			--row: 140px;
+			--min-photo: 0.3; /* no photo narrower than 30% of the grid (see gallery.js) */
 			gap: 6px;
 		}
 

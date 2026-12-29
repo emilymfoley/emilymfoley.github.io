@@ -21,15 +21,20 @@
 		var style = getComputedStyle(grid),
 			target = parseFloat(style.getPropertyValue('--row')),
 			gap = parseFloat(style.columnGap) || 0,
+			// Narrowest a photo may be, as a share of the grid width (set on phones only).
+			minWidth = (parseFloat(style.getPropertyValue('--min-photo')) || 0) * width,
 			best = [{ cost: 0 }]; // best[i]: cheapest way to lay out the first i photos
 
 		for (var end = 1; end <= links.length; end++) {
 			best[end] = { cost: Infinity };
-			for (var start = end - 1, sum = 0; start >= 0; start--) {
+			for (var start = end - 1, sum = 0, narrowest = Infinity; start >= 0; start--) {
 				sum += ratios[start];
+				narrowest = Math.min(narrowest, ratios[start]);
 				var height = (width - gap * (end - start - 1)) / sum;
 				if (height < target / 3 && start < end - 1)
 					break;
+				if (narrowest * height < minWidth && start < end - 1)
+					continue; // a photo in this row would be too skinny
 				var cost = best[start].cost + Math.pow(height / target - 1, 2);
 				if (cost < best[end].cost)
 					best[end] = { cost: cost, start: start, height: height };
@@ -65,9 +70,16 @@
 	function show(i) {
 		current = (i + links.length) % links.length;
 		var link = links[current];
-		img.removeAttribute('src'); // don't leave the previous photo up while loading
-		img.src = link.href;
-		img.alt = link.querySelector('img').alt;
+		var thumb = link.querySelector('img');
+		// Show the thumbnail (usually already loaded) right away, then swap in the large photo.
+		img.src = thumb.currentSrc || thumb.src;
+		img.alt = thumb.alt;
+		var large = new Image();
+		large.onload = function() {
+			if (links[current] === link)
+				img.src = large.src;
+		};
+		large.src = link.href;
 		caption.textContent = link.dataset.caption;
 		// Preload the next one.
 		new Image().src = links[(current + 1) % links.length].href;
